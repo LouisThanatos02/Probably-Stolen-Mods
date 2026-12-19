@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>turbo_booster_convenience</ID>
+  <Name>更便利的渦輪加速器 | Turbo Booster Convenience</Name>
+  <Author>Loui4T&amp;Codex</Author>
+  <ModVersion>1.4.0</ModVersion>
+  <Description>可將渦輪加速器拖曳到原版機器介面，或裝備後左鍵點擊介面空白處加速；兩種操作可在模組設定中分別開關。 / Drag a turbo booster onto a vanilla machine window, or equip it and left-click a blank area to boost. Each input method has its own toggle in mod settings.</Description>
+  <GameVersions>
+    <Version>0.46D</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>TurboBoosterConvenience_1.4.0.dll</Assembly>
+  </Assemblies>
+  <Capabilities>
+  </Capabilities>
+</Manifest>
+

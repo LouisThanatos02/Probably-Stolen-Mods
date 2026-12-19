@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>wilde_ui_pin</ID>
+  <Name>介面專注 | Interface Focus</Name>
+  <Author>Loui4T&amp;Codex</Author>
+  <ModVersion>1.0.0</ModVersion>
+  <Description>暫時收起機器視窗與電話，專注查看王爾德升級或意見箱介面 / Temporarily hides machine windows and phone while viewing Wilde upgrades or feedback.</Description>
+  <GameVersions>
+    <Version>0.46</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>InterfaceFocus_1.0.0.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>
+
